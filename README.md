@@ -1,6 +1,6 @@
-TURABI SMART AUTOMATION — v1.8.3
+TURABI SMART AUTOMATION — v1.8.13
 
-This release restores the v1.8.1 client-side trading engine as the baseline for Simulated Mode and retains the v1.8.2 visual branding. Existing SL/target/trailing calculations are not intentionally redesigned.
+This backend documentation is aligned with the v1.8.13 application source package. The backend remains a health/status and adapter scaffold; it does not provide working broker authentication, live quotes, order execution, or broker-native SL.
 
 MODES
 - Simulated: local virtual market feed and virtual orders; broker login is not required.
