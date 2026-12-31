@@ -1,3 +1,7 @@
+TURAB AL-DHAHAB AUTOMATION v1.8.9
+
+Updates: Daily Risk Control input draft preservation; Active Position Edit label/input DOM preservation; Live Mode ambient sound ON/OFF and volume control with fade-in/fade-out. Existing trading engine, order logic, SL/target calculations, and mode separation are retained.
+
 TURABI SMART AUTOMATION — v1.8.3
 
 This release restores the v1.8.1 client-side trading engine as the baseline for Simulated Mode and retains the v1.8.2 visual branding. Existing SL/target/trailing calculations are not intentionally redesigned.
