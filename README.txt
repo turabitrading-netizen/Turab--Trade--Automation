@@ -40,7 +40,7 @@ V1.8.4 UPDATE
 - English/Hindi UI toggle added for mapped interface labels.
 - Simulated prices remain synthetic test prices, not official live market quotes. Paper Trading remains blocked until a verified broker feed is available.
 
-v1.8.6 UI / navigation update
+v1.8.7 UI / navigation update
 - Removed Backend, Broker and Live Trading quick buttons from the header; the centered logo now has a larger SMART AUTOMATION line and gold underline.
 - Backend, broker, Broker-native SL and Live Trading locked indicators remain in Trading & Broker Settings.
 - Hamburger menu now opens existing working sections without a page reload: Trading & Broker Settings, Funds & Reports, Order History, Risk Management, and Voice Alert Settings.
