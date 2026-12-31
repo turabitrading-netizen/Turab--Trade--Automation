@@ -1,7 +1,7 @@
 {
-  "name": "Turab Al-Dhahab Automation",
-  "short_name": "Turab Dhahab",
-  "description": "Three-mode trading dashboard with broker-feed paper workspace",
+  "name": "TURABI SMART AUTOMATION",
+  "short_name": "TURABI",
+  "description": "Turabi Automation trading dashboard",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
