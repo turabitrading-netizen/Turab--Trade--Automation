@@ -1,6 +1,6 @@
-TURAB AL-DHAHAB AUTOMATION v1.8.9
+TURAB AL-DHAHAB AUTOMATION v1.8.10
 
-Updates: Daily Risk Control input draft preservation; Active Position Edit label/input DOM preservation; Live Mode ambient sound ON/OFF and volume control with fade-in/fade-out. Existing trading engine, order logic, SL/target calculations, and mode separation are retained.
+Scoped update only: combined Daily Profit & Loss Risk Control; configurable Daily Loss Limit; Daily Profit Unlimited or custom limit; one Daily P&L Reset control; latched daily risk lock; close losing positions after Daily Loss Limit hit while retaining profitable positions until they turn negative; explicit Live Market Sound start control and Android-compatible AudioContext resume. Existing trading engine, order, SL/target/trailing, funds, broker, and history logic otherwise retained.
 
 TURABI SMART AUTOMATION — v1.8.3
 
