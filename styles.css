@@ -120,3 +120,5 @@ dialog{background:#071b11;color:#f8edc8;border-color:#d6aa32}dialog p{color:#e0d
 #liveSoundToggle{min-height:40px;font-weight:800;border:2px solid #d6aa32;padding:9px 14px}
 .voice-settings-panel .voice-controls{display:flex;align-items:center;gap:12px}
 @media(max-width:520px){.voice-settings-panel .voice-controls{align-items:stretch;flex-direction:column}.voice-settings-panel .voice-volume{justify-content:space-between}}
+
+.history-delete-tools{margin:14px 0;padding:14px;border:1px solid rgba(20,120,80,.28);border-radius:12px;background:rgba(20,120,80,.055)}.history-delete-tools h3{margin:0 0 10px;font-size:1rem}.history-delete-tools .danger{align-self:end}.history-delete-tools .hint{margin:8px 0 0}
