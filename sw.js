@@ -1,4 +1,4 @@
-const CACHE='turab-al-dhahab-v1.8.17';
+const CACHE='turab-al-dhahab-v1.8.18';
 const PREFIX='turab-al-dhahab-';
 const ASSETS=['./','./index.html','./styles.css','./app.js','./manifest.json','./icon.svg','./turabi-logo-premium.png'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(ASSETS)).then(()=>self.skipWaiting())));
