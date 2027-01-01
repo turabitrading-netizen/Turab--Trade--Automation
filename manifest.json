@@ -1,7 +1,7 @@
 {
   "name": "TURABI SMART AUTOMATION",
   "short_name": "TURABI",
-  "description": "Turabi Automation trading dashboard",
+  "description": "Turab Trade Automation v1.9.0 \u2014 simulated trading and broker readiness diagnostics",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

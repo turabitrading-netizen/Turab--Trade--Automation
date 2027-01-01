@@ -1,11 +1,12 @@
 {
-  "name": "turab-al-dhahab-backend",
-  "version": "1.8.19",
+  "name": "turab-trade-automation-backend",
+  "version": "1.9.0",
   "private": true,
-  "description": "Turabi Smart Automation modular broker backend scaffold",
+  "description": "Turab Trade Automation backend with explicit broker readiness diagnostics",
   "main": "server.js",
   "scripts": {
-    "start": "node server.js"
+    "start": "node server.js",
+    "test": "node --test"
   },
   "engines": {
     "node": ">=20"

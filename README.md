@@ -1,9 +1,17 @@
-# Backend — Turabi Smart Automation v1.8.18
+# Backend — Turab Trade Automation v1.9.0
 
-This backend package version is aligned with the v1.8.18 frontend source release. Broker adapters remain interface stubs; this release does not claim live broker connectivity, real order execution, or broker-native SL support.
+This release provides backend health and readiness diagnostics only. It does not implement broker login, live market data, order execution, broker-native protective orders, or app-closed trade management.
 
-## v1.8.18
-The frontend automatically enables and starts the existing Ambient Sound whenever Live Trading Mode is selected. The existing user OFF and volume controls remain available. No broker adapter or backend execution capability was added.
+## Endpoints
+- `GET /health` — backend process health and version.
+- `GET /api/readiness` — readiness breakdown and explicit blockers.
+- `GET /api/brokers` — Navia and Angel One adapter status.
+- `GET /api/market/quotes?broker=navia|angelone` — HTTP 503 until an official authenticated market-data adapter is implemented.
 
-## Retained v1.8.16 risk behavior
-Daily Profit Limit enforcement remains as documented in the main README: Unlimited disables the cap; a saved custom cap closes open positions and cancels pending orders when reached, then holds the risk lock until reset.
+## Environment
+- `PORT` defaults to `3000`.
+- `APP_ORIGIN` must be the exact frontend origin for browser CORS.
+- `ALLOW_LOCALHOST=true` is for local development only.
+- `STATIC_EGRESS_IP` is a configuration marker only; it neither provisions a static IP nor verifies broker allowlisting.
+
+Live Trading remains locked. Keep all broker credentials server-side and never put them in frontend files or chat.
