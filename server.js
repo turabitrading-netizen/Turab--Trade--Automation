@@ -3,10 +3,11 @@
 const http = require('node:http');
 const { URL } = require('node:url');
 const PORT = Number(process.env.PORT || 3000);
+const HOST = (process.env.HOST || '0.0.0.0').trim() || '0.0.0.0';
 const APP_ORIGIN = (process.env.APP_ORIGIN || '').trim();
 const ALLOW_LOCALHOST = process.env.ALLOW_LOCALHOST === 'true';
 const STATIC_EGRESS_IP = (process.env.STATIC_EGRESS_IP || '').trim();
-const VERSION = '1.9.0';
+const VERSION = '1.9.1';
 
 function send(res, status, body, origin) {
   res.writeHead(status, {
@@ -129,7 +130,7 @@ const server = http.createServer((req, res) => {
   return send(res, 404, { ok: false, error: 'Not found' }, corsOrigin);
 });
 
-server.listen(PORT, '0.0.0.0', () => console.log(`Turabi backend v${VERSION} listening on ${PORT}`));
+server.listen(PORT, HOST, () => console.log(`Turabi backend v${VERSION} listening on ${HOST}:${PORT}`));
 function shutdown() {
   server.close(() => process.exit(0));
   setTimeout(() => process.exit(1), 10000).unref();

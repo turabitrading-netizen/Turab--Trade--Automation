@@ -51,3 +51,10 @@ v1.8.7 UI / navigation update
 - Dashboard retains Market Watch, order panel, pending orders, open positions, funds/P&L, quick risk and voice status. Active positions show SL and T1/T2/T3 values and retain Edit SL/TG and Close actions.
 - Auto Trading is shown as OFF / NOT ENABLED because automatic execution is not implemented in this build; no fake control or execution was added.
 - Trading Engine, order/risk calculations, SL/target advancement, funds storage and broker feed logic are unchanged.
+
+
+BACKEND SECURITY UPDATE v1.9.1
+- Backend bind address is configurable with HOST. Use HOST=127.0.0.1 behind Nginx on VPS; retain HOST=0.0.0.0 on Render/container hosting.
+- .gitignore excludes .env files, node_modules and logs. Never commit real broker credentials or tokens.
+- Backend CI tests the loopback bind configuration.
+- This is not broker integration: live market data and order execution remain unimplemented; Live Trading remains locked.

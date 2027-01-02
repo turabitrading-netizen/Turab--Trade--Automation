@@ -18,7 +18,7 @@ test.before(async () => {
   const port = await freePort();
   base = `http://127.0.0.1:${port}`;
   child = spawn(process.execPath, [path.join(__dirname, 'server.js')], {
-    env: { ...process.env, PORT: String(port), APP_ORIGIN: 'https://example.test', ALLOW_LOCALHOST: 'false', STATIC_EGRESS_IP: '' },
+    env: { ...process.env, PORT: String(port), HOST: '127.0.0.1', APP_ORIGIN: 'https://example.test', ALLOW_LOCALHOST: 'false', STATIC_EGRESS_IP: '' },
     stdio: 'ignore'
   });
   let ready = false;
@@ -32,7 +32,7 @@ test.after(() => { if (child && !child.killed) child.kill('SIGTERM'); });
 
 test('health identifies backend version without claiming broker connectivity', async () => {
   const r = await fetch(base + '/health'); const d = await r.json();
-  assert.equal(r.status, 200); assert.equal(d.version, '1.9.0');
+  assert.equal(r.status, 200); assert.equal(d.version, '1.9.1');
   assert.equal(d.backendConnected, true); assert.equal(d.brokerConnected, false);
   assert.equal(d.tradingEnabled, false); assert.equal(d.staticEgressIpConfigured, false);
 });

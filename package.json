@@ -1,6 +1,6 @@
 {
   "name": "turab-trade-automation-backend",
-  "version": "1.9.0",
+  "version": "1.9.1",
   "private": true,
   "description": "Turab Trade Automation backend with explicit broker readiness diagnostics",
   "main": "server.js",
