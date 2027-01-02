@@ -17,7 +17,7 @@ let child, base;
 test.before(async () => {
   const port = await freePort();
   base = `http://127.0.0.1:${port}`;
-  child = spawn(process.execPath, [path.join(__dirname, '..', 'server.js')], {
+  child = spawn(process.execPath, [path.join(__dirname, 'server.js')], {
     env: { ...process.env, PORT: String(port), APP_ORIGIN: 'https://example.test', ALLOW_LOCALHOST: 'false', STATIC_EGRESS_IP: '' },
     stdio: 'ignore'
   });
